@@ -4,11 +4,13 @@
 
 ## 安装
 
-本插件包仅支持 DSH `0.2.2-rc.1`。开发需要 Node.js `^22.19.0 || >=24.0.0` 和 pnpm `11.28.5`。
+本插件包支持 DSH `^0.2.3-alpha.2`，包含 DSH `0.2.3`。开发需要 Node.js `^22.19.0 || >=24.0.0` 和 pnpm `11.28.5`；运行 DSH 时使用对应发行版要求的 Node.js 版本。
 
 在 DSH 插件管理器中安装发布压缩包 `https://github.com/MeirinRuan/dsh-workspace-drop/releases/latest/download/dsh-workspace-drop.tgz`，然后启用 `dsh-workspace-drop`。也可以先构建，再安装本地检出的目录。插件包补丁添加 workspace-drop 加载项，客户端在 `shell.overlay` 插槽中追加提示层。
 
 启用公开包前，先禁用旧的 `@local/dsh-workspace-drop` 插件包。两者共用提示层、事件监听器和语言命名空间，不能同时启用。
+
+本插件没有运行时 npm 依赖，不需要 `dsh-moyu-dev-preset`。如果安装时该预设返回 404，需要修复 DSH 配置中已有预设包的 registry 来源。只有不再需要该预设选项，也不再需要重启后恢复使用该预设的会话时，才移除预设包。
 
 在插件管理器中禁用或卸载本包后，监听器、语言字典、样式和提示层会移除。卸载会等待已经开始的注册完成，并停止尚未开始的队列；已经添加的工作区仍然保留。
 

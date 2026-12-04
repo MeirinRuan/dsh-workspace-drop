@@ -1,6 +1,6 @@
 {
   "name": "dsh-workspace-drop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Drag local folders into DSH to register them as workspaces.",
   "author": "MeirinRuan",
@@ -30,7 +30,7 @@
     "docs/guide.zh.md"
   ],
   "engines": {
-    "dsh": "0.2.2-rc.1",
+    "dsh": "^0.2.3-alpha.2",
     "node": "^22.19.0 || >=24.0.0"
   },
   "scripts": {

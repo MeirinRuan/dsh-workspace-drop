@@ -4,11 +4,13 @@
 
 ## Installation
 
-This bundle supports DSH `0.2.2-rc.1` only. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`.
+This bundle supports DSH `^0.2.3-alpha.2`, including DSH `0.2.3`. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`; running DSH requires the Node.js version specified by that DSH release.
 
 In DSH Plugin Manager, install the release tarball from `https://github.com/MeirinRuan/dsh-workspace-drop/releases/latest/download/dsh-workspace-drop.tgz`, then enable `dsh-workspace-drop`. You can also install a local checkout after building it. The bundle patch adds the workspace-drop plugin, whose client contributes a `shell.overlay` entry.
 
 Disable the old `@local/dsh-workspace-drop` bundle before enabling this public package. They share the same overlay, event listeners and locale namespace and must not be enabled together.
+
+This bundle has no runtime npm dependencies and does not require `dsh-moyu-dev-preset`. If installing it reports a 404 for that preset, fix that existing package's registry source in the DSH profile. Remove the preset only if you no longer need its preset selection or to resume sessions that use it after restarting DSH.
 
 Disable or uninstall this bundle in Plugin Manager to remove its listeners, locale dictionaries, styles and overlay. Unloading waits for a started registration and stops subsequent queued registrations. Existing workspace registrations remain available.
 
