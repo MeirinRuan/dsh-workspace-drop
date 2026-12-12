@@ -4,7 +4,7 @@
 
 ## 安装
 
-本插件包支持 DSH `^0.2.3-alpha.2`，包含 DSH `0.2.3`。开发需要 Node.js `^22.19.0 || >=24.0.0` 和 pnpm `11.28.5`；运行 DSH 时使用对应发行版要求的 Node.js 版本。
+本插件包支持 DSH `^0.2.3-alpha.2 || >=0.3.0-0 <0.4.0-0`。开发需要 Node.js `^22.19.0 || >=24.0.0` 和 pnpm `11.28.5`；运行 DSH 时使用对应发行版要求的 Node.js 版本。
 
 在 DSH 插件管理器中安装发布压缩包 `https://github.com/MeirinRuan/dsh-workspace-drop/releases/latest/download/dsh-workspace-drop.tgz`，然后启用 `dsh-workspace-drop`。也可以先构建，再安装本地检出的目录。插件包补丁添加 workspace-drop 加载项，客户端在 `shell.overlay` 插槽中追加提示层。
 

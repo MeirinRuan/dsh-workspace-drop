@@ -4,7 +4,7 @@
 
 ## Installation
 
-This bundle supports DSH `^0.2.3-alpha.2`, including DSH `0.2.3`. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`; running DSH requires the Node.js version specified by that DSH release.
+This bundle supports DSH `^0.2.3-alpha.2 || >=0.3.0-0 <0.4.0-0`. Development requires Node.js `^22.19.0 || >=24.0.0` and pnpm `11.28.5`; running DSH requires the Node.js version specified by that DSH release.
 
 In DSH Plugin Manager, install the release tarball from `https://github.com/MeirinRuan/dsh-workspace-drop/releases/latest/download/dsh-workspace-drop.tgz`, then enable `dsh-workspace-drop`. You can also install a local checkout after building it. The bundle patch adds the workspace-drop plugin, whose client contributes a `shell.overlay` entry.
 
